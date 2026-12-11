@@ -1,7 +1,7 @@
 {
   "title": "Replication material for: Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)",
   "upload_type": "software",
-  "version": "1.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-11",
   "description": "Python scripts, keyword thesaurus, result tables, appendices (search strategy, screening record, codebook and coding matrix), SHA-256 hashes of the original Scopus and Web of Science exports, BibFusion run logs and the six figures of the article \"Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)\". The raw database exports are not included because of the Scopus and Web of Science licence terms; the README explains how to rebuild the corpus. Code: MIT licence. Appendices, thesaurus, derived data and figures: CC BY 4.0.",
   "creators": [
