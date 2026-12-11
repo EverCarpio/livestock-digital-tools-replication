@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Replication material for: Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)"
+type: software
+version: "1.0"
+date-released: "2026-12-11"
+license: MIT
+authors:
+  - family-names: "Carpio-Meza"
+    given-names: "Ever"
+    affiliation: "Universidad Nacional de Colombia, Sede La Paz"
+    orcid: "https://orcid.org/0009-0008-3245-0416"
+  - family-names: "Martínez Torres"
+    given-names: "Jesús Andrés"
+    affiliation: "Universidad Nacional de Colombia, Sede La Paz"
+  - family-names: "Torres González"
+    given-names: "Cristian David"
+    affiliation: "Universidad Nacional de Colombia, Sede La Paz"
+  - family-names: "Suárez Herrón"
+    given-names: "Juan Eduardo"
+    affiliation: "Universidad Nacional de Colombia, Sede La Paz"
+keywords:
+  - livestock production
+  - digital tools
+  - smallholders
+  - agricultural extension
+  - bibliometrics
+  - systematic review
+preferred-citation:
+  type: article
+  title: "Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)"
+  year: 2026
+  authors:
+    - family-names: "Carpio-Meza"
+      given-names: "Ever"
+    - family-names: "Martínez Torres"
+      given-names: "Jesús Andrés"
+    - family-names: "Torres González"
+      given-names: "Cristian David"
+    - family-names: "Suárez Herrón"
+      given-names: "Juan Eduardo"

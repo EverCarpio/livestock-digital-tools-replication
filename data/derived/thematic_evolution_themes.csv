@@ -1,0 +1,14 @@
+period,documents,theme,n_terms,occurrences,terms
+2017-2023,64,precision livestock farming,9,49,precision livestock farming; mobile applications; mobile phones; rfid; animal health; mastitis; animal welfare; livestock farming; identification
+2017-2023,64,technology adoption,3,19,technology adoption; agricultural extension; ict
+2017-2023,64,dairy farming,5,19,dairy farming; internet of things; decision support; artificial intelligence; poultry farming
+2017-2023,64,beef and buffalo,3,8,beef and buffalo; farm information management; sustainability
+2017-2023,64,computer vision,3,7,computer vision; machine learning; deep learning
+2017-2023,64,gps,3,7,gps; food industry; sensors
+2017-2023,64,traceability,2,5,traceability; food security
+2017-2023,64,smart farming,1,2,smart farming
+2024-2026,71,internet of things,19,114,internet of things; artificial intelligence; smart farming; decision support; large language models; machine learning; animal health; animal welfare; sensors; computer vision; deep learning; automation; edge computing; explainable ai; identification; livestock monitoring; poultry farming; natural language processing; beef and buffalo
+2024-2026,71,precision livestock farming,8,63,precision livestock farming; dairy farming; livestock farming; mobile applications; farm information management; precision agriculture; model validation; disease
+2024-2026,71,technology adoption,7,31,technology adoption; ict; smallholder farmers; mobile phones; willingness to pay; sustainability; food industry
+2024-2026,71,agricultural extension,2,4,agricultural extension; food security
+2024-2026,71,social media and messaging,1,2,social media and messaging

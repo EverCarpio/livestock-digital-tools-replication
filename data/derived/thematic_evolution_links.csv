@@ -1,0 +1,16 @@
+from_theme,to_theme,shared_terms,inclusion
+beef and buffalo,precision livestock farming,farm information management,0.333
+beef and buffalo,internet of things,beef and buffalo,0.333
+beef and buffalo,technology adoption,sustainability,0.333
+computer vision,internet of things,computer vision; deep learning; machine learning,1.000
+dairy farming,internet of things,artificial intelligence; decision support; internet of things; poultry farming,0.800
+dairy farming,precision livestock farming,dairy farming,0.200
+gps,internet of things,sensors,0.333
+gps,technology adoption,food industry,0.333
+precision livestock farming,precision livestock farming,livestock farming; mobile applications; precision livestock farming,0.375
+precision livestock farming,internet of things,animal health; animal welfare; identification,0.333
+precision livestock farming,technology adoption,mobile phones,0.143
+smart farming,internet of things,smart farming,1.000
+technology adoption,technology adoption,ict; technology adoption,0.667
+technology adoption,agricultural extension,agricultural extension,0.500
+traceability,agricultural extension,food security,0.500

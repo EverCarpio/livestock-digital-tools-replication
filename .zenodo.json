@@ -1,0 +1,38 @@
+{
+  "title": "Replication material for: Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)",
+  "upload_type": "software",
+  "version": "1.0",
+  "publication_date": "2026-12-11",
+  "description": "Python scripts, keyword thesaurus, result tables, appendices (search strategy, screening record, codebook and coding matrix), SHA-256 hashes of the original Scopus and Web of Science exports, BibFusion run logs and the six figures of the article \"Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)\". The raw database exports are not included because of the Scopus and Web of Science licence terms; the README explains how to rebuild the corpus. Code: MIT licence. Appendices, thesaurus, derived data and figures: CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Carpio-Meza, Ever",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz",
+      "orcid": "0009-0008-3245-0416"
+    },
+    {
+      "name": "Martínez Torres, Jesús Andrés",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz"
+    },
+    {
+      "name": "Torres González, Cristian David",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz"
+    },
+    {
+      "name": "Suárez Herrón, Juan Eduardo",
+      "affiliation": "Universidad Nacional de Colombia, Sede La Paz"
+    }
+  ],
+  "keywords": [
+    "livestock production",
+    "digital tools",
+    "smallholders",
+    "agricultural extension",
+    "bibliometrics",
+    "systematic review"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Appendices, thesaurus, derived data and figures in appendices/, data/ and figures/ are released under CC BY 4.0."
+}

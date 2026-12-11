@@ -1,0 +1,221 @@
+Versión docente: 1.0 Revisión: ffda6561f812a2645c9fb234fa0536a798d694e3
+Parche: campos nulos en referencias WoS; vacíos conservados como vacíos.
+
+              ============================
+                Reading WoS file...
+              ============================
+              
+1. WoS DataFrame successfully created
+INICIO: enrich_wos_with_openalex_authors — puede tardar; espera al mensaje FIN.
+FIN: enrich_wos_with_openalex_authors — 1.8 minutos; recuperación guardada.
+2. WoS authors enriched with OpenAlex (names/ORCID/IDs)
+3. WoS references extracted
+INICIO: enrich_references_with_openalex — puede tardar; espera al mensaje FIN.
+[OpenAlex ERROR] DOI 10.31033/ijemr: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.31033/ijemr?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.53555/kuey.v30i4.1826: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.53555/kuey.v30i4.1826?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.14429/djlit.40.6.15611: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.14429/djlit.40.6.15611?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5555/3104322.3104425: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5555/3104322.3104425?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.24466/ijbschs.28.1_1: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.24466/ijbschs.28.1_1?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3745/jips.02.0190: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3745/jips.02.0190?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.9790/0050-03064449: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.9790/0050-03064449?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.15662/ijareeie.2016.0504162: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.15662/ijareeie.2016.0504162?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5455/vetworld.2012.694-704: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5455/vetworld.2012.694-704?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5281/zenodo.1137126: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5281/zenodo.1137126?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1002/(sici)1097-4571(199605)47:5: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1002/(sici)1097-4571(199605)47:5?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1007/978-3-031-88711-620: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1007/978-3-031-88711-620?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.13253/j.cnki.ddjjgl.2020.07.001: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.13253/j.cnki.ddjjgl.2020.07.001?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.4060/cc6125-n: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.4060/cc6125-n?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5555/3666122.3667638: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5555/3666122.3667638?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.48550/arxiv.2108.arxiv:2108.07732: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.48550/arxiv.2108.arxiv:2108.07732?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1162/tacl_a_00276/1923288: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1162/tacl_a_00276/1923288?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1109/icaiet55139.20229936826: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1109/icaiet55139.20229936826?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1109/iicaiets5139.2022.9936826: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1109/iicaiets5139.2022.9936826?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1007/s10584-017-2106-8: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1007/s10584-017-2106-8?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.11648/j.jim.20221102.11: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.11648/j.jim.20221102.11?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.4102/aej.v1i1.19i: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.4102/aej.v1i1.19i?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1155/2013/94963: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1155/2013/94963?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1007/978-3-031-04349-92: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1007/978-3-031-04349-92?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3965/j.ijabe.20120503.001: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3965/j.ijabe.20120503.001?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3965/j.issn.1934-6344.2011.02.001-022: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3965/j.issn.1934-6344.2011.02.001-022?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.4060/ca8388-n: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.4060/ca8388-n?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1111/ajae.1215: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1111/ajae.1215?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1659/0276-4741(2001)021: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1659/0276-4741(2001)021?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.2785/714519: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.2785/714519?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3965/j.ijabe.20120503.001: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3965/j.ijabe.20120503.001?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.21162/pakjas/19.8292: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.21162/pakjas/19.8292?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.22034/gjesm.2019.si.14: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.22034/gjesm.2019.si.14?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3389/fvets: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3389/fvets?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5829/idosi.jri.2017.72.81: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5829/idosi.jri.2017.72.81?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1892/0891-6640(2000)014: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1892/0891-6640(2000)014?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1002/1097-0088(20000630)20:8: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1002/1097-0088(20000630)20:8?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.2307/27919868: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.2307/27919868?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3920/978-90-8686-940-4434: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3920/978-90-8686-940-4434?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3965/j.ijabe.20120503.001: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3965/j.ijabe.20120503.001?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1890/1540-9295(2007)5: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1890/1540-9295(2007)5?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.2989/10220119.2017.1387175: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.2989/10220119.2017.1387175?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1257/app.20190075: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1257/app.20190075?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.57546/livestocktechnology.2020.776-jan._8: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.57546/livestocktechnology.2020.776-jan._8?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1186/s40813-016-0020: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1186/s40813-016-0020?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5555/2145432.2145462: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5555/2145432.2145462?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1002/1099-1743(200011)17:1: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1002/1099-1743(200011)17:1?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1111/j.1948-7169.1999.tb00250.xarxiv:https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1948-7169.1999.tb00250.x: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1111/j.1948-7169.1999.tb00250.xarxiv:https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1948-7169.1999.tb00250.x?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.7527/s1000-6893.2025.31967: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.7527/s1000-6893.2025.31967?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5836/ijam/2020-09-33: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5836/ijam/2020-09-33?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5555/2145432.2145600: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5555/2145432.2145600?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1016/j.animal.2023.100694: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1016/j.animal.2023.100694?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3389/fgene.2022.927911: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3389/fgene.2022.927911?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3389/fvets.2023.1096823: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3389/fvets.2023.1096823?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.6041/j.issn.1000-1298.2019.s0.042: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.6041/j.issn.1000-1298.2019.s0.042?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.5281/zenodo.1137126: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.5281/zenodo.1137126?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1109/healthcom60970: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1109/healthcom60970?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.3000/19770677.l_2011.304.eng: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.3000/19770677.l_2011.304.eng?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1002/1099-1255(200009/10)15:5: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1002/1099-1255(200009/10)15:5?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1016/b978-0-12-802508-6.00032: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1016/b978-0-12-802508-6.00032?api_key=[CLAVE_OCULTA]
+[OpenAlex ERROR] DOI 10.1175/1520-0469(1957)014: 404 Client Error: Not Found for url: https://api.openalex.org/works/doi:10.1175/1520-0469(1957)014?api_key=[CLAVE_OCULTA]
+FIN: enrich_references_with_openalex — 67.2 minutos; recuperación guardada.
+4. WoS references enriched with OpenAlex
+/usr/local/lib/python3.13/dist-packages/bibfusion/modules/merge_wos_ref.py:103: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  combined_df = pd.concat([wos_df, wos_ref_cleaned], ignore_index=True)
+5. WoS and references DataFrame merged
+5.1. WoS journal data standardized
+6. Missing ISSN/EISSN filled with Scimago
+6.1. SR aggregated and Scimago IDs attached
+6.2. Duplicate source IDs resolved in WoS
+7. WoS author raw data generated
+8. WoS author data enriched
+9. WoS author, ArticleAuthor, and affiliation data generated
+9.1. Author consolidation generated: AuthorPerson/AuthorAlias/AuthorConflicts
+9.2. Added PersonID to Author and ArticleAuthor
+10. Affiliation countries extracted
+12 duplicate rows found based on 'doi' (only with valid DOI).
+11. Article entity obtained
+
+              ===============================
+                Reading Scopus file...
+              ===============================
+              
+1. Scopus DataFrame created
+INICIO: enrich_scopus_with_openalex_authors — puede tardar; espera al mensaje FIN.
+FIN: enrich_scopus_with_openalex_authors — 2.0 minutos; recuperación guardada.
+2. Scopus authors enriched with OpenAlex (names/ORCID/IDs)
+INICIO: generate_references_column — puede tardar; espera al mensaje FIN.
+DOI not found (404): 10.6041/j.issn.1000-1298.2025.09.022. Skipping.
+DOI not found (404): 10.69085/eb20252063. Skipping.
+DOI not found (404): 10.11975/j.issn.1002-6819.2017.21.024. Skipping.
+DOI not found (404): 10.11975/j.issn.1002-6819.202509096. Skipping.
+DOI not found (404): 10.13998/j.cnki.issn1002-1248.25-0218. Skipping.
+DOI not found (404): 10.70102/AEJ.2026.18.2s.95. Skipping.
+DOI not found (404): 10.11975/j.issn.1002-6819.2022.14.027. Skipping.
+DOI not found (404): 10.70102/AEJ.2026.18.2s.89. Skipping.
+FIN: generate_references_column — 2.3 minutos; recuperación guardada.
+3. Scopus references extracted
+INICIO: openalex_enrich_ref — puede tardar; espera al mensaje FIN.
+Work ID not found (404): W2495913695. Skipping.
+Work ID not found (404): W6721382742. Skipping.
+Work ID not found (404): W2937184820. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W1595927545. Skipping.
+Work ID not found (404): W6767822223. Skipping.
+Work ID not found (404): W2605165679. Skipping.
+Work ID not found (404): W2187236819. Skipping.
+Work ID not found (404): W2602146549. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W6804978128. Skipping.
+Work ID not found (404): W6776443580. Skipping.
+Work ID not found (404): W3109160322. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W6755708993. Skipping.
+Work ID not found (404): W6770616967. Skipping.
+Work ID not found (404): W6876245331. Skipping.
+Work ID not found (404): W6876880234. Skipping.
+Work ID not found (404): W6882071761. Skipping.
+Work ID not found (404): W6698025526. Skipping.
+Work ID not found (404): W4226518680. Skipping.
+Work ID not found (404): W6712122890. Skipping.
+Work ID not found (404): W3007139343. Skipping.
+Work ID not found (404): W6774207517. Skipping.
+Work ID not found (404): W3110768610. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W6673209958. Skipping.
+Work ID not found (404): W6792471456. Skipping.
+Work ID not found (404): W2768747615. Skipping.
+Work ID not found (404): W6624131675. Skipping.
+Work ID not found (404): W6682103797. Skipping.
+Work ID not found (404): W6662753088. Skipping.
+Work ID not found (404): W6682465963. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W6812045117. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W6683613112. Skipping.
+Work ID not found (404): W6692563746. Skipping.
+Work ID not found (404): W6755798085. Skipping.
+Work ID not found (404): W6756652849. Skipping.
+Work ID not found (404): W6757489062. Skipping.
+Work ID not found (404): W6758138303. Skipping.
+Work ID not found (404): W6758710894. Skipping.
+Work ID not found (404): W6764720454. Skipping.
+Work ID not found (404): W6767662219. Skipping.
+Work ID not found (404): W6771114602. Skipping.
+Work ID not found (404): W7073807554. Skipping.
+Work ID not found (404): W2769241969. Skipping.
+Work ID not found (404): W2187665115. Skipping.
+Work ID not found (404): W2258498826. Skipping.
+Work ID not found (404): W6692203417. Skipping.
+Work ID not found (404): W2184269346. Skipping.
+Work ID not found (404): W2297071933. Skipping.
+Work ID not found (404): W2619211488. Skipping.
+Work ID not found (404): W6827953254. Skipping.
+Work ID not found (404): W2189625117. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W2892703193. Skipping.
+Work ID not found (404): W6604317980. Skipping.
+Work ID not found (404): W2284179561. Skipping.
+Work ID not found (404): W6695908967. Skipping.
+Work ID not found (404): W6796089481. Skipping.
+Work ID not found (404): W6964053362. Skipping.
+Work ID not found (404): W6746986119. Skipping.
+Work ID not found (404): W6785088983. Skipping.
+Work ID not found (404): W6793974415. Skipping.
+Work ID not found (404): W260994251. Skipping.
+Work ID not found (404): W6790099149. Skipping.
+Work ID not found (404): W6753388807. Skipping.
+Work ID not found (404): W4285719527. Skipping.
+Work ID not found (404): W2557395449. Skipping.
+Work ID not found (404): W3168888853. Skipping.
+Work ID not found (404): W3140428646. Skipping.
+Work ID not found (404): W6766985642. Skipping.
+Work ID not found (404): W3091245962. Skipping.
+Work ID not found (404): W1591703475. Skipping.
+FIN: openalex_enrich_ref — 64.3 minutos; recuperación guardada.
+4. Scopus references enriched with OpenAlex
+5. 'source_title' column filled from Scimago
+6. 'SR_ref' column generated with format: FIRSTAUTHOR, YEAR, SOURCE_TITLE
+7. Scopus citation DataFrame generated
+8. Scopus and references DataFrames merged
+8.1. Author names filled from full names
+Found 482 duplicate rows based on 'doi' (excluding empty DOIs).
+9. Article entity obtained
+10. Standardize Scopus journal data
+11. Filled missing ISSN/EISSN with Scimago
+12. SR added and Scimago IDs attached
+13. Duplicate source IDs resolved in Scopus
+14. Year and Scimago information added to scimagodb
+15. 'scopus_author_raw' generated
+16. Enriched 'scopus_author_raw'
+17. Scopus_author, articleauthor_scopus, and scopus_author_affiliation generated
+17.1. Consolidation of authors (Scopus) generated and PersonID propagated
+18. Affiliation countries extracted
+WoS main (orig): 188
+Scopus main (orig): 213
+WoS main merged: 188
+Scopus main merged: 213
+Main después merge: 273
+Main después merge: 273
+20. All_* (WoS+Scopus) generated in 'all_data_wos_scopus'
+
+              =================================================
+               Both WoS and Scopus files have been processed.
+              =================================================
+              
+'preprocessing_df' executed in 9908.13 seconds
+TERMINADO: siete tablas generadas y legibles. Falta auditar su calidad.
