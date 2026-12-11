@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this material, please cite it as below."
 title: "Replication material for: Digital tools for livestock management: A scientometric analysis and systematic review of channels, adoption and effects (2017–2026)"
 type: software
-version: "1.0.1"
-doi: "10.5281/zenodo.25078502"
+version: "1.0.2"
+doi: "10.5281/zenodo.25078501"
 date-released: "2026-12-11"
 license: MIT
 authors:
