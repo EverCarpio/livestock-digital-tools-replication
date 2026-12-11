@@ -112,3 +112,11 @@ The original exports (`scopus.csv`, 213 records; `wos.txt`, 188 records; 17 Octo
 
 - Code (`scripts/`, `run_all.sh`): MIT licence (see `LICENSE`).
 - Appendices, thesaurus, derived data and figures (`appendices/`, `data/`, `figures/`): Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+## Citation
+
+If you use this material, please cite the article. The citation data are in `CITATION.cff` and in the "Cite this repository" button of GitHub.
+
+## Contact
+
+Ever Carpio-Meza, Universidad Nacional de Colombia, Sede La Paz, ecarpio@unal.edu.co
