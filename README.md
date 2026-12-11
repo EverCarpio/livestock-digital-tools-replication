@@ -4,6 +4,8 @@ Replication material for the article **"Digital tools for livestock management: 
 
 All bibliometric results and the six figures are computed in Python from the output of BibFusion 1.0.0, the tool used to merge the Scopus and Web of Science exports. Every script checks its results against the values reported in the article and stops if they differ.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25078502
+
 ## Contents
 
 ```
@@ -98,6 +100,7 @@ The seeds are set in `scripts/python/config.py`.
 | most_shared_references.csv | cited works shared by the most included articles |
 | coupling_communities.csv, coupling_documents.csv | communities of Figure 6 and the articles in each one |
 | robustness_without_borderline.csv | main results without the 27 borderline cases (Table 5) |
+| screening_reverification.csv | screening decisions of the first author (R1) and of the subsequent logged re-verification by the AI assistant (R2), with the final decision for each of the 268 records; agreement 248 of 268, Cohen's κ = 0.85; the 20 discrepancies were resolved by the first author, who retained the R1 decisions |
 
 ## Rebuilding the corpus
 
@@ -115,7 +118,7 @@ The original exports (`scopus.csv`, 213 records; `wos.txt`, 188 records; 17 Octo
 
 ## Citation
 
-If you use this material, please cite the article. The citation data are in `CITATION.cff` and in the "Cite this repository" button of GitHub.
+If you use this material, please cite the article and the Zenodo archive (https://doi.org/10.5281/zenodo.25078502). The citation data are in `CITATION.cff` and in the "Cite this repository" button of GitHub.
 
 ## Contact
 
